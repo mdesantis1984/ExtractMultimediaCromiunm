@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Extract Multimedia</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="title-wrap">
+      <h1>Extract Multimedia</h1>
+      <span id="count-badge" class="badge">0</span>
+    </div>
+    <button id="refresh-btn" class="icon-btn" type="button" title="Rescan page">Refresh</button>
+  </header>
+
+  <main id="content" class="content">
+    <p id="status" class="status">Scanning page...</p>
+    <ul id="media-list" class="media-list" hidden></ul>
+  </main>
+
+  <footer class="footer">
+    <span class="hint">Tip: Right-click any media or page body &rarr; Download multimedia</span>
+  </footer>
+
+  <script src="media-core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

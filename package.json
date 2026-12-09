@@ -1,0 +1,9 @@
+{
+  "name": "extract-multimedia-chromium",
+  "version": "1.0.0",
+  "description": "Simple Chrome & Edge extension to detect and download audio, video, and other multimedia elements.",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
